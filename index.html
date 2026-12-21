@@ -37,3 +37,4 @@ const poems=[
 ];
 let last=-1;function getFortune(){let n=Math.floor(Math.random()*poems.length);if(n===last)n=(n+1)%poems.length;last=n;const p=poems[n];document.getElementById("title").textContent=p.title;const box=document.getElementById("poem");box.replaceChildren(...p.lines.map(line=>{const el=document.createElement("p");el.textContent=line;return el}));document.getElementById("meaning").textContent=p.meaning;document.getElementById("fortune").classList.add("show");document.getElementById("fortune").scrollIntoView({behavior:"smooth",block:"start"});}
 </script></body></html>
+<!-- github pages rebuild--!>
