@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071a36">
+<meta name="description" content="فال حافظ و تبریک شب یلدا از طرف فروشگاه ماشین‌آلات و ابزارآلات نجاری پایون، نمایندگی استان فارس؛ یاسر جوکار.">
+<title>شب یلدا مبارک | فروشگاه پایون</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+*{box-sizing:border-box}body{margin:0;min-width:320px;font-family:Vazirmatn,Tahoma,sans-serif;color:#fff4dc;background:radial-gradient(ellipse at 50% 0%,#183967 0,#081b38 48%,#041126 100%);min-height:100vh}
+.page{position:relative;overflow:hidden;max-width:760px;margin:auto;padding:28px 20px 24px;min-height:100vh;background:linear-gradient(180deg,rgba(8,27,55,.88),rgba(4,17,38,.96));isolation:isolate}
+.page:before{content:"";position:absolute;inset:12px;border:1px solid rgba(220,169,82,.35);border-radius:26px;pointer-events:none;z-index:-1}
+.glow{position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(75px);opacity:.2;z-index:-1}.one{background:#b52535;top:300px;right:-140px}.two{background:#d7a64e;bottom:150px;left:-150px}
+.brand{text-align:center;padding:15px 12px 22px}.logo{width:142px;height:142px;margin:0 auto 8px;border:3px solid #d5aa60;border-radius:32px;transform:rotate(45deg);display:grid;place-items:center;color:#142d55;background:#fff0d2;font-size:23px;font-weight:800;box-shadow:0 0 0 7px rgba(213,170,96,.12)}.logo span{transform:rotate(-45deg)}
+.brand-en{font-size:13px;letter-spacing:1px;color:#e5c27d;margin:8px 0 18px}.shop{font-size:19px;font-weight:800;margin:12px 0 3px;color:#fff0d1}.rep{margin:0;color:#e4c78e;font-size:14px}
+.hero{text-align:center;padding:22px 10px 24px}.eyebrow{font-size:13px;color:#e7c889}h1{font-size:clamp(43px,9vw,68px);line-height:1.35;color:#f4d18c;margin:12px 0;text-shadow:0 3px 0 #7a431d,0 8px 25px #000}.greeting{font-size:17px;font-weight:600;line-height:2;margin:8px auto;max-width:560px}.ornament{color:#d9aa5b;font-size:24px;margin:8px}.intro{color:#e8d8bc;line-height:2}
+button{font-family:inherit;cursor:pointer}.main,.again{border:2px solid #f1cf8b;border-radius:999px;background:linear-gradient(120deg,#a51e2d,#6f1423);color:#fff3d8;padding:14px 34px;font-weight:800;font-size:18px;box-shadow:0 8px 22px #0005}.main{margin-top:12px}
+.fortune{display:none;background:#fff0d6;color:#34213a;border:4px double #c18b3b;border-radius:24px;padding:24px 20px;margin:10px auto 28px;max-width:590px;text-align:center;box-shadow:0 12px 35px #0005}.fortune.show{display:block;animation:rise .45s ease}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.kicker{color:#9a672b;font-size:14px}.fortune h2{color:#7b1b2b;margin:8px 0 18px}.poem{font-size:17px;line-height:2.1;font-weight:600}.poem p{margin:2px}.meaning{border-top:1px solid #d6b77e;margin-top:18px;padding-top:12px;text-align:right;line-height:2}.meaning h3{color:#8b2532;margin:0 0 4px}.meaning p{margin:0}.again{font-size:14px;padding:10px 22px;margin-top:15px}
+.wish{text-align:center;padding:22px 18px;border-top:1px solid #a87c43;border-bottom:1px solid #a87c43;line-height:2}.pomegranate{font-size:34px;color:#e2b765}.wish p{margin:5px auto;max-width:540px}.wish strong{color:#f1ce8a}
+footer{text-align:center;padding:24px 10px 12px;display:grid;gap:8px}.footer-title{font-size:19px;color:#f1cf8b;font-weight:800}footer a{color:#fff1d5;text-decoration:none;direction:ltr}footer p{font-size:13px;color:#d9c49e;margin:4px}
+@media(max-width:480px){.page{padding:22px 17px}.logo{width:112px;height:112px;font-size:19px}.shop{font-size:16px}.greeting{font-size:15px}.poem{font-size:15px}.main{font-size:16px}}
+</style></head>
+<body><main class="page"><div class="glow one"></div><div class="glow two"></div>
+<header class="brand"><div class="logo"><span>جوکار ماشین</span></div><div class="brand-en">Jokar Machin Shiraz</div><p class="shop">فروشگاه ماشین‌آلات و ابزارآلات نجاری پایون</p><p class="rep">نمایندگی استان فارس | یاسر جوکار</p></header>
+<section class="hero"><div class="eyebrow">به رسم مهر و دوستی در بلندترین شب سال</div><h1>شب یلدا مبارک</h1><p class="greeting">با آرزوی شبی سرشار از آرامش، برکت و روزهایی پربار</p><div class="ornament">✦ ❧ ✦</div><p class="intro">در این شب خاطره‌انگیز، نیتی کنید و مهمان فال حافظ شوید.</p><button class="main" onclick="getFortune()">نیت کردم، فال بگیر</button></section>
+<section class="fortune" id="fortune" aria-live="polite"><div class="kicker">فال حافظ شما</div><h2 id="title"></h2><div class="poem" id="poem"></div><div class="meaning"><h3>تعبیر فال</h3><p id="meaning"></p></div><button class="again" onclick="getFortune()">گرفتن فال دوباره</button></section>
+<section class="wish"><div class="pomegranate">❋</div><p>امیدواریم گرمای مهر، روشنایی امید و شیرینی موفقیت، همراه روزهایتان باشد.</p><strong>یلدایتان خجسته و دلتان گرم</strong></section>
+<footer><div class="footer-title">با مهر، فروشگاه پایون</div><a href="https://instagram.com/jokar_abzar.shiraz" target="_blank" rel="noopener">@jokar_abzar.shiraz</a><a href="tel:09171066403">۰۹۱۷۱۰۶۶۴۰۳</a><p>نمایندگی استان فارس | یاسر جوکار</p></footer>
+<div style="text-align:center;font-size:11px;color:#a9a08e;margin-top:20px">این صفحه به مناسبت شب یلدا تهیه شده است.</div></main>
+<script>
+const poems=[
+{title:"غزل امید",lines:["یوسف گمگشته بازآید به کنعان، غم مخور","کلبه احزان شود روزی گلستان، غم مخور","ای دل غمدیده حالت بِه شود، دل بد مکن","وین سر شوریده بازآید به سامان، غم مخور"],meaning:"این فال نویدبخش پایان نگرانی‌ها و رسیدن روزهای روشن است. اگر در انتظار نتیجه‌ای هستید، امیدتان را حفظ کنید و با صبر و تدبیر به راه خود ادامه دهید."},
+{title:"غزل عشق و همراهی",lines:["اگر آن ترک شیرازی به دست آرد دل ما را","به خال هندویش بخشم سمرقند و بخارا را","بده ساقی می باقی که در جنت نخواهی یافت","کنار آب رکن‌آباد و گلگشت مصلا را"],meaning:"این فال از ارزش مهر، دوستی و قدرشناسی می‌گوید. فرصت‌های خوب را با مهربانی و نگاه مثبت دنبال کنید و در تصمیم‌هایتان دل و خرد را کنار هم قرار دهید."},
+{title:"غزل گشایش",lines:["دوش وقت سحر از غصه نجاتم دادند","و اندر آن ظلمت شب آب حیاتم دادند","بیخود از شعشعه پرتو ذاتم کردند","باده از جام تجلی صفاتم دادند"],meaning:"پس از دوره‌ای از ابهام، امکان روشن‌شدن مسیر و پیدا شدن راه‌حل وجود دارد. به تجربه‌ها اعتماد کنید و برای شروعی تازه آماده باشید."},
+{title:"غزل شکیبایی",lines:["صبر و ظفر هر دو دوستان قدیمند","بر اثر صبر نوبت ظفر آید","ای دل غمدیده حالت به شود، دل بد مکن","وین سر شوریده بازآید به سامان، غم مخور"],meaning:"پیام این فال، شکیبایی و استمرار است. برای رسیدن به خواسته‌ها عجله نکنید؛ قدم‌های کوچک و پیوسته می‌توانند نتیجه‌ای ارزشمند بسازند."}
+];
+let last=-1;function getFortune(){let n=Math.floor(Math.random()*poems.length);if(n===last)n=(n+1)%poems.length;last=n;const p=poems[n];document.getElementById("title").textContent=p.title;const box=document.getElementById("poem");box.replaceChildren(...p.lines.map(line=>{const el=document.createElement("p");el.textContent=line;return el}));document.getElementById("meaning").textContent=p.meaning;document.getElementById("fortune").classList.add("show");document.getElementById("fortune").scrollIntoView({behavior:"smooth",block:"start"});}
+</script></body></html>
